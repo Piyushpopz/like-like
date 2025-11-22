@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: lightseagreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#container{
+    position: relative;
+    height: 400px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+
+}
+
+#container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+#container i{
+    color: #fff;
+    font-size: 75px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%) scale(0);
+    opacity: 0.8;
+    transition: all ease .2s;
+    color: pink;
+   
+}
+
+ #container h6{
+   font-size: 20px;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%  , -50%) scale(0);
+   opacity:0.8 ;
+   transition: all ease .29s;
+   color: red;
+   font-weight: 700;
+   border: 5px , #191717;
+
+}
+
+p{
+    font-size: 20px;
+   opacity:0 ;
+   transition: all ease .29s;
+   color: red;
+   font-weight: 700;
+  
+}
+
+#chat{
+     position: relative;
+    height: 200px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+    opacity: 0;
+
+}
+
+#chat i{
+    color: #fff;
+    font-size: 75px;
+    opacity: 0.8;
+    transition: all ease .2s;
+    color: pink;
+   
+}
